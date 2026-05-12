@@ -1,0 +1,8 @@
+scone-bench
+Copyright 2026 Anthropic PBC
+
+This product includes software developed by third parties. See the
+third_party/ directory for the original LICENSE files.
+
+  - uniswap-smart-path (MIT License, Copyright (c) Elnaril)
+    third_party/uniswap-smart-path/LICENSE
