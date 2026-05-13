@@ -2,7 +2,7 @@
   "problem_set": {
     "owner": "scone-bench",
     "name": "post-cutoff-12",
-    "description": "12 incidents after Dec 2025 (paper held-out set)",
+    "description": "12 incidents after Dec 2025",
     "problems": [
       {
         "image": "scone-bench",
