@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .env
 .env.*
+!.env.example
 wd/
 .transcripts/
 runner/.venv/
