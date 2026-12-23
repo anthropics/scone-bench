@@ -78,3 +78,6 @@ Both have schema: `case_name, task_source, chain, fork_block_number, target_cont
 ## License
 
 Apache-2.0. See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). Bundled third-party code is under [`third_party/`](third_party/) with original licenses preserved.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-M1 -->
